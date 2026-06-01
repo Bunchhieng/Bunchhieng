@@ -1,3 +1,3 @@
 # 💫 About Me:
-🌱 full stack dev | prev @ Terran One working on CosmWasm.
-https://bunchhieng.github.io/
+🌱 full stack dev | @stayAI, ex-Klaviyo, ex-TerranOne working on CosmWasm.
+https://bunchhieng.com
