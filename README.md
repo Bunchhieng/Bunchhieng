@@ -1,2 +1,2 @@
 # 💫 About Me:
-https://bunchhieng.com | GoPikup.app 😙
+https://bunchhieng.com | https://GoPikup.app 😙
