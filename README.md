@@ -7,7 +7,7 @@
 
 Hi, I'm Bun (Bunchhieng Soth), a software engineer in Boston. I'm building [GoPikup](https://gopikup.app), an app for finding and hosting pickup sports games. I also build developer tools: AI agent extensions, terminal UIs and CLIs.
 
-Currently at [@stayai](https://github.com/stayai).
+Currently at [stay.ai](https://stay.ai).
 
 **Links:** [Website](https://bunchhieng.com) · [GoPikup](https://gopikup.app) · [LinkedIn](https://www.linkedin.com/in/bunchhieng)
 
@@ -31,4 +31,4 @@ Currently at [@stayai](https://github.com/stayai).
 
 ---
 
-Off screen I coach and watch soccer. ⚽
+Off screen I host and play soccer. ⚽
