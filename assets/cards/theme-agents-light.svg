@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="190" viewBox="0 0 400 190" role="img" aria-label="AI agent tooling"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0891b2"/><stop offset="0.55" stop-color="#6d28d9"/><stop offset="1" stop-color="#db2777"/></linearGradient></defs>
+<rect x="1" y="1" width="398" height="188" rx="16" fill="#ffffff" stroke="url(#g)" stroke-width="2"/>
+<g fill="none" stroke="#6d28d9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="translate(12,10)"><circle cx="40" cy="38" r="8"/><circle cx="64" cy="26" r="4"/><circle cx="64" cy="52" r="4"/><path d="M47 35l13-8M47 41l13 9"/></g>
+<text x="28" y="116" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#0f172a">AI agent tooling</text>
+<text x="28" y="146" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="16" fill="#475569">Extensions for the pi agent:</text>
+<text x="28" y="168" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="16" fill="#475569">radar, brainbud, autoresearch.</text></svg>

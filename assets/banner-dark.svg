@@ -1,8 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Bun (Bunchhieng Soth). Software engineer building GoPikup">
-  <rect width="1280" height="320" rx="16" fill="#0d1117"/>
-  <circle cx="1120" cy="60" r="140" fill="#4493f8" opacity="0.12"/>
-  <circle cx="1010" cy="270" r="90" fill="#4493f8" opacity="0.10"/>
-  <text x="80" y="150" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="72" font-weight="700" fill="#f0f6fc">Bun</text>
-  <text x="80" y="205" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="30" fill="#9198a1">Software engineer · building GoPikup</text>
-  <text x="80" y="250" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="24" fill="#4493f8">AI agent tools · CLIs · TUIs</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-label="Bun (Bunchhieng Soth). Software engineer building GoPikup. AI agent tools, CLIs, TUIs.">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="0.55" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b17"/><stop offset="1" stop-color="#0d1530"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#22d3ee" stroke-opacity="0.07" stroke-width="1"/></pattern>
+<radialGradient id="o1"><stop offset="0" stop-color="#a78bfa" stop-opacity=".45"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+<radialGradient id="o2"><stop offset="0" stop-color="#22d3ee" stop-opacity=".40"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+<clipPath id="r"><rect width="1280" height="340" rx="20"/></clipPath></defs>
+<g clip-path="url(#r)"><rect width="1280" height="340" fill="url(#bg)"/><rect width="1280" height="340" fill="url(#grid)"/>
+<circle cx="1060" cy="70" r="260" fill="url(#o1)"/><circle cx="880" cy="320" r="220" fill="url(#o2)"/>
+<g fill="none" stroke="url(#g)" stroke-width="2" opacity=".8"><path d="M700 60H820l30 30h140l24-24h90"/><path d="M760 280h100l26-26h170l30 30h120"/><path d="M980 150h90l20 20h110"/></g>
+<g fill="url(#g)"><circle cx="1100" cy="66" r="5"/><circle cx="1270" cy="284" r="5"/><circle cx="1200" cy="170" r="5"/></g>
+<rect x="1" y="1" width="1278" height="338" rx="19" fill="none" stroke="url(#g)" stroke-width="2"/></g>
+<text x="80" y="95" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="22" fill="#22d3ee">&gt; hello, world_</text>
+<text x="76" y="185" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="96" font-weight="800" fill="url(#g)" letter-spacing="-2">Bun</text>
+<text x="80" y="232" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="30" fill="#e6edf7">Software engineer · building GoPikup</text>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18"><rect x="80" y="256" width="168" height="36" rx="18" fill="#16213f" stroke="#22d3ee" stroke-opacity=".6"/><text x="164" y="280" text-anchor="middle" fill="#22d3ee">AI agents</text>
+<rect x="260" y="256" width="110" height="36" rx="18" fill="#16213f" stroke="#a78bfa" stroke-opacity=".6"/><text x="315" y="280" text-anchor="middle" fill="#a78bfa">CLIs</text>
+<rect x="382" y="256" width="110" height="36" rx="18" fill="#16213f" stroke="#f472b6" stroke-opacity=".6"/><text x="437" y="280" text-anchor="middle" fill="#f472b6">TUIs</text></g>
 </svg>
