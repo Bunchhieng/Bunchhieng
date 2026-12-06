@@ -9,7 +9,7 @@ Hi, I'm Bun (Bunchhieng Soth), a software engineer in Boston. I'm building [GoPi
 
 Currently at [@stayai](https://github.com/stayai).
 
-**Links:** [Website](https://bunchhieng.com) · [GoPikup](https://gopikup.app)
+**Links:** [Website](https://bunchhieng.com) · [GoPikup](https://gopikup.app) · [LinkedIn](https://www.linkedin.com/in/bunchhieng)
 
 ### What I work on
 
