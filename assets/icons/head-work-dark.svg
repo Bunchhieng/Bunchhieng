@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="846" height="52" viewBox="0 0 846 52" role="img" aria-label="What I Work On"><defs>
-<linearGradient id="v" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
-<linearGradient id="h" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa" stop-opacity=".6"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></linearGradient></defs>
-<rect x="0" y="6" width="6" height="34" rx="3" fill="url(#v)"/>
-<text x="22" y="34" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="28" font-weight="700" letter-spacing="4" fill="#e6edf7">WHAT I WORK ON</text>
-<rect x="0" y="48" width="846" height="2" rx="1" fill="url(#h)"/></svg>
