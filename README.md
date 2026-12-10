@@ -10,8 +10,8 @@ Currently at [stay.ai](https://stay.ai).
 <a href="https://www.linkedin.com/in/bunchhieng"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/linkedin-dark.svg"><img alt="LinkedIn" src="./assets/buttons/linkedin-light.svg" height="34"></picture></a>
 </p>
 
-**What I work on:** product engineering (GoPikup) · AI agent tooling · CLIs and TUIs in Go and Rust
+**What I work on:** (GoPikup) · AI agent tooling · CLIs and TUIs in Go and Rust
 
 ---
 
-Off screen I host and play soccer. ⚽
+Off screen, I host and play soccer. ⚽
