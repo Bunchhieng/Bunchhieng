@@ -1,5 +1,3 @@
-<a href="https://bunchhieng.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg"><img alt="Bun (Bunchhieng Soth). AI agent tools, CLIs, TUIs." src="./assets/banner-light.svg" width="100%"></picture></a>
-
 Hi, I'm Bun (Bunchhieng Soth), a software engineer in Boston. Currently at [stay.ai](https://stay.ai).
 
 <p>
